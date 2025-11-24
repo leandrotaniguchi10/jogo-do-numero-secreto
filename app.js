@@ -9,8 +9,8 @@ function exibirTextoNaTela(tag,texto) {
 }
 
 function exibirTextoInicial() {
-    exibirTextoNaTela('h1',"Jogo do número secreto!")
-    exibirTextoNaTela('p',"Escolha um número de 1 a 10!")
+    exibirTextoNaTela('h1',"Jogo do número secreto!");
+    exibirTextoNaTela('p',"Escolha um número de 1 a 10!");
 }
 exibirTextoInicial();
 
@@ -61,5 +61,5 @@ function reiniciarJogo() {
     limparcampo();
     tentativas = 1;
     exibirTextoInicial();
-    document.getElementById('reiniciar').setAttribute('disabled',true)
+    document.getElementById('reiniciar').setAttribute('disabled',true);
 }
